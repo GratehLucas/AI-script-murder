@@ -1,0 +1,76 @@
+# ========== 依赖目录 ==========
+node_modules
+.pnp
+.pnp.js
+
+# ========== 构建产物 ==========
+dist
+dist-ssr
+*.local
+build
+out
+
+# ========== 日志文件 ==========
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+debug.log
+
+# ========== 环境变量文件（敏感信息，不要提交）==========
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ========== 编辑器 / IDE ==========
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# ========== 调试文件 ==========
+*.tsbuildinfo
+*.tsbuildinfo
+coverage
+*.lcov
+.nyc_output
+
+# ========== 临时文件 ==========
+*.tmp
+*.temp
+.cache
+.parcel-cache
+.vite
+.turbo
+
+# ========== 包管理器锁文件（根据你用的包管理器选）==========
+# 如果用 npm，保留 package-lock.json，不要加这行
+# package-lock.json
+
+# 如果用 pnpm，保留 pnpm-lock.yaml，不要加这行
+# pnpm-lock.yaml
+
+# 如果用 yarn，保留 yarn.lock，不要加这行
+# yarn.lock
+
+# ========== 其他 ==========
+*.zip
+*.rar
+*.7z
+*.bak
+*.old
+# Local TLS certificates and private keys
+*.pem
+*.key
